@@ -4,8 +4,12 @@ using namespace std;
 int main() { 
   int number;
 
-  cout << "Enter a number: ";
-  cin >> number;
+  cout << "Enter an integer number: ";
+
+  if (!(cin >> number)) {
+    cout << "Invalid input.Please enter an integer only." << endl;
+    return 0;
+  }
 
   if (number % 2 == 0) {
     cout << "The number is EVEN." << endl;
